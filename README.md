@@ -38,15 +38,6 @@ Powered by tea and infinite loops.
 
 ---
 
-### GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tobiaszcetera&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60A5FA&icon_color=60A5FA&text_color=c9d1d9" alt="GitHub Stats for tobiaszcetera" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tobiaszcetera&layout=compact&hide_border=true&bg_color=0d1117&title_color=60A5FA&text_color=c9d1d9" alt="Top Languages for tobiaszcetera" />
-</div>
-
----
-
 <div align="center">
   <sub>Powered by tea and infinite loops. · <a href="https://github.com/tobiaszcetera">GitHub</a> · <a href="https://www.linkedin.com/in/cetera/">LinkedIn</a> · <a href="https://www.qaforge.tech/">Portfolio</a></sub>
 </div>
