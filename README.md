@@ -16,31 +16,6 @@ Powered by tea and infinite loops.
 
 ---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Craft &amp; Philosophy</h3>
-      <p>Debugging my way through life, one bug at a time.</p>
-      <ul>
-        <li><strong>Workflow:</strong> Ctrl+C enthusiast and Ctrl+V master.</li>
-        <li><strong>Focus:</strong> Clean code, calm debugging, real impact</li>
-        <li><strong>Fuel:</strong> Powered by tea and infinite loops.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Runtime Loop</h3>
-      <pre lang="ts"><code>while (tea.level &gt; 0) {
-  const snippet = clipboard.ctrlC();
-  codebase.ctrlV(snippet);
-  life.debugNextBug();
-  tea.sip();
-}</code></pre>
-    </td>
-  </tr>
-</table>
-
----
-
 ### Interactive Dossier
 
 <details>
@@ -60,6 +35,15 @@ Powered by tea and infinite loops.
   <br />
   All bugs are strictly free-range during prototyping and responsibly squashed before merging to <code>main</code>.
 </details>
+
+---
+
+### GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tobiaszcetera&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60A5FA&icon_color=60A5FA&text_color=c9d1d9" alt="GitHub Stats for tobiaszcetera" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tobiaszcetera&layout=compact&hide_border=true&bg_color=0d1117&title_color=60A5FA&text_color=c9d1d9" alt="Top Languages for tobiaszcetera" />
+</div>
 
 ---
 
