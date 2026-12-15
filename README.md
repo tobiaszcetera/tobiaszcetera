@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/your-username">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1100&color=059669&center=true&vCenter=true&width=740&height=56&lines=Code+Whisperer+%7C+Bug+Breeder+Extraordinaire;Ctrl%2BC+enthusiast+and+Ctrl%2BV+master.;Debugging+my+way+through+life%2C+one+bug+at+a+time.;Powered+by+tea+and+infinite+loops." alt="Code Whisperer | Bug Breeder Extraordinaire" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=740&height=56&lines=Code+Whisperer+%7C+Bug+Breeder+Extraordinaire;Ctrl%2BC+enthusiast+and+Ctrl%2BV+master.;Debugging+my+way+through+life%2C+one+bug+at+a+time.;Powered+by+tea+and+infinite+loops." alt="Code Whisperer | Bug Breeder Extraordinaire" />
 </a>
 
 ### Code Whisperer | Bug Breeder Extraordinaire
