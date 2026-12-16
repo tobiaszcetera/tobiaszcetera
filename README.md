@@ -38,6 +38,14 @@ Powered by tea and infinite loops.
 
 ---
 
+### Portfolio & Live Projects
+
+- **Tobix.app:** [https://tobix.app/](https://tobix.app/) — portfolio & web games/apps hub
+- **PokéBastion 3D:** [https://pokebastion.tobix.app/](https://pokebastion.tobix.app/) — live 3D browser tower defense game
+- **QAForge.tech:** [https://www.qaforge.tech/](https://www.qaforge.tech/) — QA automation & test engineering
+
+---
+
 <div align="center">
-  <sub>Powered by tea and infinite loops. · <a href="https://github.com/tobiaszcetera">GitHub</a> · <a href="https://www.linkedin.com/in/cetera/">LinkedIn</a> · <a href="https://www.qaforge.tech/">Portfolio</a></sub>
+  <sub>Powered by tea and infinite loops. · <a href="https://github.com/tobiaszcetera">GitHub</a> · <a href="https://www.linkedin.com/in/cetera/">LinkedIn</a> · <a href="https://tobix.app/">Tobix.app</a> · <a href="https://pokebastion.tobix.app/">PokéBastion 3D</a> · <a href="https://www.qaforge.tech/">Portfolio (QAForge.tech)</a></sub>
 </div>
