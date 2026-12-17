@@ -6,7 +6,7 @@
 
 ### Code Whisperer | Bug Breeder Extraordinaire
 
-<sub>Software Developer & Problem Solver</sub>
+<sub>QA Automation Engineer (Java · Playwright · TypeScript) & Indie Web Dev</sub>
 
 **Ctrl+C** enthusiast and **Ctrl+V** master.  
 Debugging my way through life, one bug at a time.  
@@ -47,5 +47,5 @@ Powered by tea and infinite loops.
 ---
 
 <div align="center">
-  <sub>Powered by tea and infinite loops. · <a href="https://github.com/tobiaszcetera">GitHub</a> · <a href="https://www.linkedin.com/in/cetera/">LinkedIn</a> · <a href="https://tobix.app/">Tobix.app</a> · <a href="https://pokebastion.tobix.app/">PokéBastion 3D</a> · <a href="https://www.qaforge.tech/">Portfolio (QAForge.tech)</a></sub>
+  <sub>Powered by tea and infinite loops. · <a href="https://github.com/tobiaszcetera">GitHub</a> · <a href="https://www.linkedin.com/in/cetera/">LinkedIn</a> · <a href="https://tobix.app/">Tobix.app</a> · <a href="https://pokebastion.tobix.app/">PokéBastion 3D</a> · <a href="https://www.qaforge.tech/">QAForge.tech</a></sub>
 </div>
