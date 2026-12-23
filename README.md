@@ -8,8 +8,6 @@
 
 <sub>QA Automation Engineer (Java · Playwright · TypeScript) & Indie Web Dev</sub>
 
-<br /><br />
-
 **Ctrl+C** enthusiast and **Ctrl+V** master.  
 Debugging my way through life, one bug at a time.  
 Powered by tea and infinite loops.
@@ -45,15 +43,6 @@ Powered by tea and infinite loops.
 - **[Tobix.app](https://tobix.app/)** — portfolio & web games/apps hub
 - **[PokéBastion 3D](https://pokebastion.tobix.app/)** — live 3D browser tower defense game
 - **[QAForge.tech](https://www.qaforge.tech/)** — QA automation & test engineering
-
----
-
-### GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tobiaszcetera&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=60A5FA&icon_color=60A5FA&text_color=c9d1d9" alt="GitHub Stats for tobiaszcetera" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tobiaszcetera&layout=compact&hide_border=true&bg_color=0d1117&title_color=60A5FA&text_color=c9d1d9" alt="Top Languages for tobiaszcetera" />
-</div>
 
 ---
 
